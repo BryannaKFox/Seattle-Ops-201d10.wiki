@@ -26,7 +26,7 @@ Bash being scriptable means that anything that is typed in Bash can also be type
 
 Currently, I am in IT and in my daily work life I do deal with all, customization, automation, and trying my best to be efficient. Customizing programs specifically for the company policies are something that is very common and important. Creating tasks to be done through automation is something we have recently adopted and are utilizing to run the monthly, weekly reports along with other time-consuming tasks. If we were to adopt Bash and use that I think that we would be able to become more efficient and save time to do focus on other important tasks. 
 
-##Works Cited
+## Works Cited
 
 What is Bash? (n.d.). Opensource.com. https://opensource.com/resources/what-bash
 
